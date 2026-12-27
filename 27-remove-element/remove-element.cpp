@@ -2,14 +2,19 @@ class Solution {
 public:
     int removeElement(vector<int>& nums, int val) {
 
-        int ans = 0;
+        int start = 0, end = nums.size()-1;
 
-        for(int i=0; i<nums.size(); i++) {
-            if(nums[i] != val) {
-                nums[ans] = nums[i];
-                ans++;
-            }
+        while(start <=  end) {
+            
+        
+            if(nums[start]==val) {
+            swap(nums[start],nums[end]);
+            end--;  
+            }  
+            else {
+            start++;
         }
-        return ans;
+        }
+       return start;
     }
 };
