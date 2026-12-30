@@ -11,7 +11,7 @@ public:
                 if(s1[i+j]!=s2[j]) 
                     break;
 
-                if(j==n-1) 
+                if(j==n-1)           // j last la gela mhanje all characters match zale
                      return i;
                 
                 }
